@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "nosneakoffset",
+	"version": "${version}",
+	"name": "No Sneak Offset",
+	"description": "Removes the unwanted player position offset applied while sneaking, keeping the player visually aligned with their actual position.",
+	"authors": [
+		"_Niko_"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/no-sneak-offset",
+		"sources": "https://github.com/NikoWorks175/No-Sneak-Offset"
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/nosneakoffset/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"nosneakoffset.NoSneakOffset"
+		],
+		"client": [
+			"nosneakoffset.client.NoSneakOffsetClient"
+		]
+	},
+	"mixins": [
+		"nosneakoffset.mixins.json",
+		{
+			"config": "nosneakoffset.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
