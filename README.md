@@ -1,5 +1,8 @@
 # No Sneak Offset
 
+<img width="1920" height="1080" alt="Before After" src="https://github.com/user-attachments/assets/eb5b1e68-323e-4083-a71e-86dcea7b2150" />
+
+
 A small Minecraft mod that addresses the visual offset affecting the player's feet while sneaking.
 
 ## About
